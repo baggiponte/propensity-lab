@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+
+# Generated data and local databases
+data/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.db
+*.parquet
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
